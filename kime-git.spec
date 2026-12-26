@@ -1,11 +1,11 @@
 
 Name: kime-git
-Version: 3.2.0^git_750_5c58caf
+Version: 3.2.0^git_763_6d32b1d
 Release: 1
 License: GPLv3
 Summary: Korean IME
 Url: https://github.com/Riey/kime
-Source0: %{url}/archive/5c58caf.tar.gz
+Source0: %{url}/archive/6d32b1d.tar.gz
 
 BuildRequires: clang-devel
 BuildRequires: meson
@@ -32,7 +32,7 @@ Conflicts: kime
 kime is a fast, lightweight, reliable and highly customizable input engine for Korean input.
 
 %prep
-%autosetup -n kime-5c58cafcad4b194354af69e4319c6b6f69ce7a29
+%autosetup -n kime-6d32b1d1374ab633653db561e20b3f1d25c1c339
 
 %build
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- --profile default -y
